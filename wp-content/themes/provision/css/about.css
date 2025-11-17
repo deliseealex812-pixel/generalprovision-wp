@@ -1,0 +1,543 @@
+.content-area.mission {
+    padding-top: 0;    
+}
+
+.mission-header-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    height: 790px;
+}
+
+.mission-header-wrap img {
+    position: absolute;
+    width: 100%;
+}
+
+.mission-title {
+    margin: 109px auto 0;
+    width: 297px;
+    max-width: 100%;
+	height: 157px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(46, 41, 37, 0.75);
+    border: solid 1px #ffffff;
+}
+
+.mission-title-icon-wrap {
+    position: absolute;
+    background-color: rgba(46, 41, 37, 1);
+    z-index: 1;
+    top: -25px;
+    width: 50px;
+    max-width: 100%;
+    height: 51px;
+    border-radius: 25px;
+}
+
+img.mission-title-icon {
+    width: 50px;
+    height: 51px;
+    object-fit: contain;
+}
+
+.mission-title-text {
+    margin: 45px;
+    font-size: 60px;
+	line-height: 0.7;
+	text-align: center;
+	color: #ffffff;
+}
+.mission-text p {
+    max-width: 580px;
+	height: 240px;
+    font-family: 'ProximaNovaReg';
+	font-size: 22px;
+	font-weight: 300;
+	font-style: normal;
+	font-stretch: normal;
+	line-height: 1.82;
+	letter-spacing: normal;
+	text-align: center;
+    color: #ffffff;
+    margin: 60px auto 109px;
+    opacity: 1;
+}
+
+.email {
+    display: flex;
+}
+
+    
+.email-wrap {
+    display: flex;
+    justify-content: center;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    min-height: 100px;
+    background-color: #a6974e;
+	box-shadow: 0 0 8px 0 rgba(0, 0, 0, 0.5);
+}
+
+.email-wrap span {
+    display: flex;
+    align-items: center;
+}
+
+.email-wrap p {
+    font-family: 'MoonshinerRound';
+	font-size: 40px;
+	font-weight: normal;
+	font-style: normal;
+	font-stretch: normal;
+	line-height: 0.73;
+	letter-spacing: normal;
+	text-align: center;
+    color: #ffffff;
+    opacity: 1;
+}
+
+.mission-leadership-wrap {
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    justify-content: center;
+}
+
+.mission-leadership-content, .community-team-content,
+.community-partners-content {
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    justify-content: center;    
+}
+
+.community-partners-content {
+    padding-bottom: 145px;
+}
+
+.leadership-title, .community-title {
+    margin: 143px auto 0;
+}
+
+.leadership-subtitle, .community-subtitle {
+    margin: 50px auto 0;
+    width: 580px;
+    text-align: center;
+    max-width: 100%;
+}
+
+.leadership-title h1 {
+    font-family: 'MoonshinerRound';
+	font-size: 60px;
+	font-weight: normal;
+	font-style: normal;
+	font-stretch: normal;
+	line-height: 0.7;
+	letter-spacing: normal;
+	text-align: center;
+	color: #ffffff;
+}
+
+.leaders-wrap, .team-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 50px auto 0;
+    padding-bottom: 145px;
+    max-width: 1200px;
+}
+
+.leader {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    max-width: 446px;
+    margin: 22px;
+}
+
+.leader-content {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    max-width: 446px;
+}
+
+.leader-image {
+    max-height: 546px;
+    max-width: 100%;
+}
+
+.leader-info-wrap {
+    position: absolute;
+    width: 100%;
+    bottom: 0;
+    width: 100%;
+}
+
+.leader-header {
+    width: 100%;
+	height: 152px;
+	background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.0),rgba(0, 0, 0, .75));
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-content: flex-start;
+    padding: 0 34px;
+}
+
+.leader-header p {
+    opacity: 1;
+}
+
+.leader-name {
+    font-family: 'MoonshinerRound';
+	font-size: 40px;
+	font-weight: normal;
+	font-style: normal;
+	font-stretch: normal;
+	line-height: 1.0;
+	letter-spacing: normal;
+	text-align: left;
+	color: #ffffff;
+
+}
+
+.leader-title {
+    font-family: 'ProximaNovaReg';
+	font-size: 14px;
+	font-weight: bold;
+	font-style: normal;
+	font-stretch: normal;
+	line-height: 1.07;
+	letter-spacing: normal;
+	text-align: left;
+	color: #ffffff;
+    text-transform: uppercase;
+}
+
+.leader-bio {
+    background-color: rgba(0, 0, 0, 0.75);
+    display: none;
+}
+
+.leader-bio p {
+    width: 100%;
+	font-family: 'ProximaNovaReg';
+	font-size: 15px;
+	font-weight: normal;
+	font-style: normal;
+	font-stretch: normal;
+	line-height: 1.33;
+	letter-spacing: normal;
+	text-align: left;
+    color: #ffffff;
+    padding: 0 34px 34px;
+    opacity: 1;
+}
+
+.community {
+    background-color: #121110;
+}
+
+.gp-communities-wrap {
+    display: flex;
+    justify-content: center;
+    margin-top: 52px;
+}
+
+.gp-community-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.community-badge-wrap {
+    width: 100%;
+    padding: 0 22px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.badge-space-wrap {
+    display: flex;
+    justify-content: center;
+    height: 32px;
+    margin-top: 10.6px;
+    border-bottom: 2px solid #a6974e;
+    width: 100%;
+}
+
+.badge-space {
+    width: 50%;
+    height: 32px;
+}
+
+.badge-space.left {
+    border-right: 2px solid #a6974e;
+}
+
+.team-wrap {
+    display: flex;
+    justify-content: center;
+    margin: 44px auto 0;
+    padding-bottom: 0;
+}
+
+.community-team-member {
+    padding: 0px 22px;
+}
+
+.member-image {
+    width: 201px;
+    height: 221px;
+    max-width: 100%;
+}
+
+.member-info {
+    margin: 14px 0 0;
+}
+
+.member-fname, .member-lname {
+    font-family: 'MoonshinerRound';
+	font-size: 40px;
+	font-weight: normal;
+	font-style: normal;
+	font-stretch: normal;
+	line-height: 1.0;
+	letter-spacing: normal;
+	text-align: left;
+	color: #a6974e;
+}
+
+.member-title {
+    font-family: 'ProximaNovaReg';
+	font-size: 14px;
+	font-weight: bold;
+	font-style: normal;
+	font-stretch: normal;
+	line-height: 1.07;
+	letter-spacing: normal;
+	text-align: left;
+    color: #ffffff;
+    text-transform: uppercase;
+    margin: 14px 0 0;
+}
+
+.wire {
+    display: flex;
+    justify-content: center;
+}
+
+#feed-wrapper h1 {
+    font-family: "MoonshinerRound";
+    font-size: 55px;
+    color: #a6974e;
+    margin: 0;
+    padding: 0;
+    line-height: 1;
+    text-align: center;
+}
+
+/* email form styles */
+.gp-form {
+    display: flex;
+    justify-content: center;
+    align-content: center;
+}
+
+.wpcf7-form {
+    display: flex;
+    align-content: center;
+}
+
+.gp-form input {
+    margin-left: 100px;
+    width: 250px;
+}
+
+.gp-form input p {
+    color: #121110;
+}
+input::-webkit-input-placeholder {
+    color: #121110;;
+}
+    
+input:-moz-placeholder { /* Firefox 18- */
+    color: #121110; 
+}
+    
+input::-moz-placeholder {  /* Firefox 19+ */
+    color: #121110; 
+}
+     
+.gp-form input:-ms-input-placeholder {  
+    color: #121110;
+}
+
+.gp-form input[type="submit"] {
+    padding: 13px 25px;
+    height: 50px;
+    width: 127px;
+    border: 3px solid black;
+    background-color: black;
+}
+
+.gp-form input[type="submit"] p {
+    color: #ffffff;
+}
+
+/* superwide styles */
+
+@media screen and (max-width: 1500px) {
+    .mission-header-wrap {
+        height: 675px;
+    } 
+}
+
+/* ipad Pro styles */
+@media screen and (max-width: 1025px) {
+    .mission-header-wrap {
+        height: 535px;
+    }
+    .mission-title {
+        margin: 20px auto 0;
+    }
+
+    .mission-text p {
+        margin: 40px auto 0;
+        height: auto;
+    }
+
+    .gp-form input {
+        margin-left: 35px; 
+    }
+}
+
+/* ipad styles */
+@media screen and (max-width: 769px) {
+    .mission-header-wrap {
+        height: 400px;
+    }
+
+    .mission-title {
+        height: 118px;
+    }
+
+    .mission-text p {
+        height: auto;
+        margin: 27px auto 0;
+        font-size: 20px;
+        line-height: 1.2;
+        letter-spacing: 0.5px;
+        color: #ffffff;
+    }
+
+    .email-wrap p {
+        font-size: 35px;
+        line-height: 1;
+    }
+
+    .gp-community-content {
+        padding-top: 22px;
+    }
+
+    .community-team-member {
+        padding: 22px;
+    }
+}
+
+/* phone styles */
+@media screen and (max-width: 417px) {
+    .mission-header-wrap {
+        height: fit-content;
+    }
+
+    .mission-header-wrap img {
+        display: none;
+    }
+
+    .mission-title {
+        margin-top: 55px;
+    }
+
+    .mission-title-icon-wrap img {
+        display: block;
+    }
+
+    .mission-text p {
+        text-align: justify;
+    }
+
+    .email {
+        margin-top: 35px;
+    }
+
+    .gp-communities-wrap {
+        flex-direction: column;
+        margin-top: 35px;
+    }
+
+    .leaders-wrap {
+        padding-bottom: 45px;
+    }
+
+    .community-title, .leadership-title {
+        margin-top: 45px;
+    }
+
+    .community-subtitle, .leadership-subtitle {
+        margin-top: 35px;
+    }
+
+    .email-wrap span.outer {
+        flex-direction: column;
+    }
+
+    .email-wrap span.outer  p {
+        margin-top: 33px;
+    }
+
+    .email-wrap p {
+        margin-top: 0px;
+    }
+
+    .gp-form {
+        padding: 0 10px;
+        width: 100%;
+    }
+
+    .gp-form span.wpcf7-form-control-wrap {
+        width: 100%;
+    }
+
+    .gp-form input {
+        margin-left: 0;
+        margin-top: 0;
+        width: 100%;
+    }
+
+    .gp-form input[type="submit"] {
+        margin-top: 0;
+    }
+
+    .leaders-wrap, .team-wrap {
+        margin: 35px auto 0;
+    }
+
+    .community-partners-content {
+        padding-bottom: 45px;
+    }
+
+    #feed-wrapper h1 {
+        margin: 45px auto 0;
+    }
+}

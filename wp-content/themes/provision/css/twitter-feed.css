@@ -1,0 +1,221 @@
+.feed-wrapper {
+    margin: 0 auto;
+    padding: 40px 0 115px !important;
+}
+
+.wire-list, 
+.fts-instagram-inline-block-centered,
+.feed-posts {
+    margin: 0 auto;
+    max-width: 1300px;
+    /* min-width: 1300px; */
+    transition: all 0.3s ease-in-out;
+}
+
+.fts-tweeter-wrap {
+    padding: 0;
+}
+.fts-tweeter-wrap .tweeter-info {
+    padding: 20px;
+    word-wrap: break-word;
+    font-size: 22px;
+    line-height: 26px;
+    height: 300px;
+    background-color: #5e2e1f;
+    font-family: "ProximaNovaReg";
+    position: relative;
+}
+
+.fts-tweeter-wrap .tweeter-info img {
+    border-radius: 50px;
+    max-width: 100%;
+    width: 50px;
+    height: 50px;
+    float: left;
+}
+
+.fts-twitter-image {
+    float: left;
+}
+
+.fts-twitter-user-name {
+    float: none;
+    margin-top: 10px;
+    margin-left: 60px;
+    font-family: "ProximaNovaReg";
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.fts-twitter-user-name > a,
+.fts-twitter-user-name > a:hover {
+    color: #bfb57b;
+}
+
+.fts-twitter-text {
+    clear: both;
+    margin-top: 25px;
+    font-family: "ProximaNovaReg";
+    font-size: 18px;
+    line-height: 22px;
+    color: #FFFFFF;
+    height: 165px;
+    overflow: auto;
+}
+
+.fts-twitter-text > a,
+.fts-twitter-text > a:hover {
+    color: #bfb57b;
+    text-decoration: underline;
+    font-family: "ProximaNovaReg";
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.fts-twitter-time {
+    font-family: "ProximaNovaReg";
+    font-size: 14px;
+    color: #FFFFFF;
+    position: absolute;
+    left: 20px;
+    bottom: 20px;
+}
+
+#twitter-feed-genprovision {
+    display: flex;
+    overflow: visible;
+    margin: auto;
+    text-align: center;
+    /* margin-left: -5px; */
+
+}
+@media screen and (max-width: 680px) {
+    #twitter-feed-genprovision {
+        flex-direction: column;
+    }
+}
+
+.fts-share-wrap,
+.fts-tweet-reply-right,
+.fts-twitter-favorites,
+.fts-twitter-retweet {
+    display: none;
+}
+
+
+
+.fts-tweet-reply-left {
+    float: right;
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+}
+
+.fts-tweeter-wrap:hover .fts-tweet-reply-left {
+    opacity: 1;
+}
+
+.twitter-feed-genprovision {
+    display: flex;
+    max-height: 325px;
+
+}
+
+.fts-tweeter-wrap,
+.tweeter-info,
+.feed-wrap {
+    box-sizing: border-box !important;
+    max-width: 325px !important;
+    min-width: 325px !important;
+    max-height: 325px !important;
+    min-height: 325px !important;
+    overflow: hidden;
+}
+
+.fts-tweeter-wrap {
+    display: inline-block;
+    /* margin-right: -4px; */
+    margin-bottom: -6px;
+}
+
+a.fts-twitter-at-name {
+    color: #0084b4!important;
+}
+.fts-tweeter-wrap .tweeter-info {
+    border-bottom: none;
+    text-align: left;
+}
+
+.fts-twitter-full-name {
+    display: none;
+}
+
+.feed-posts {
+    margin: auto;
+    text-align: center;
+    margin-left: -2px !important;
+}
+.feed-posts .feed-wrap {
+    box-sizing: border-box;
+    max-width: 325px;
+    min-width: 325px;
+    max-height: 325px;
+    min-height: 325px;
+    margin-bottom: -6px;
+}
+
+/* Hide 4th item in each feed if  viewport is less than 1400px */
+@media screen and (max-width: 1400px) {
+    .wire-list {
+        max-width: 975px;
+        min-width: 975px;
+        /* max-height: 650px; */
+    }
+
+    .fts-twitter-div .fts-tweeter-wrap:last-child {
+        display: none;
+    }
+    .fts-instagram-inline-block-centered .slicker-instagram-placeholder.fts-instagram-wrapper:last-of-type {
+        display: none;
+    }
+    .feed-posts .feed-wrap:last-child {
+        display: none;
+    }
+}
+
+@media screen and (max-width: 680px) {
+    .wire-list {
+        max-width: 325px;
+        min-width: 325px;
+        /* max-height: 1300px; */
+    }
+}
+@media screen and (max-width: 355px) {
+    #feed-wrapper .container-fluid {
+        padding: 0 !important;
+    }
+    .wire-list {
+        transform: scale(0.89);
+    }
+}
+
+.fts-instagram-scrollable { 
+    height: auto;
+}
+
+twitterwidget,
+#twitter-widget-0,
+#twitter-widget-1,
+#twitter-widget-2,
+#twitter-widget-3,
+.twitter-tweet.twitter-tweet-rendered, 
+.EmbeddedTweet.EmbeddedTweet--edge.js-clickToOpenTarget.tweet-InformationCircle-widgetParent {
+    display: none !important;
+    transform: scale(0) !important;
+    z-index: -1 !important;
+}
+
+
+.fts-twitter-text + .twitter-tweet.twitter-tweet-rendered {
+    display: none !important;
+    transform: scale(0) !important;
+}

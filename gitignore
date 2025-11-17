@@ -1,0 +1,114 @@
+# Packages #
+############
+*.7z
+*.dmg
+*.gz
+*.bz2
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
+*.tgz
+*.map
+
+# Logs and databases #
+######################
+*.log
+*.sql
+
+# OS generated files #
+######################
+**.DS_Store*
+ehthumbs.db
+Icon?
+Thumbs.db
+._*
+
+# Vim generated files #
+######################
+*.un~
+
+# SASS #
+##########
+**/.sass-cache
+**/.sass-cache/*
+**/.map
+
+# Composer #
+##########
+library/vendors/composer/
+!assets/js/vendor/
+wpcs/
+composer.lock
+
+# Bower #
+##########
+assets/bower_components/*
+
+# Codekit #
+##########
+/codekit-config.json
+*.codekit
+**.codekit-cache/*
+
+# NPM #
+##########
+node_modules
+
+# Compiled Files and Build Dirs #
+##########
+/README.html
+/build/
+
+# PhpStrom Project Files #
+.idea/
+library/vendors/composer
+assets/img/.DS_Store
+
+# VSCode #
+##########
+.vscode/
+
+# Wordpress files
+wp-admin
+wp-includes
+wp-content/cache
+wp-content/plugins
+wp-content/uploads
+wp-content/themes/twentytwelve
+wp-content/themes/twentythirteen
+wp-content/themes/twentyfourteen
+wp-content/themes/twentyfifteen
+wp-content/themes/twentysixteen
+wp-content/themes/twentyseventeen
+wp-content/themes/twentynineteen
+wp-content/themes/twentytwenty
+wp-content/themes/provision_old
+wp-cron.php
+wp-links-opml.php
+wp-load.php
+wp-login.php
+wp-mail.php
+wp-settings.php
+wp-signup.php
+wp-trackback.php
+xmlrpc.php
+index.php
+license.txt
+wp-activate.php
+wp-blog-header.php
+wp-comments-post.php
+wp-config.php
+
+#LegacyFiles
+.htaccess
+.ftpquota
+.google42cf0c0a33587763.html
+.google798daadc2748d647
+.htaccess.bk01.orig
+.htaccess.bk02
+error_log
+wp-config.php.before_liquid_web_changes
+wp-config.php.from_cybermedia_server
+wp-config.php.original.after_duplicator_install

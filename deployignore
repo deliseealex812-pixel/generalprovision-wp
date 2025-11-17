@@ -1,0 +1,45 @@
+## Directories to ignore
+wp-admin/**
+wp-includes/**
+wp-content/plugins/**
+wp-content/uploads/**
+## replace with your theme name
+wp-content/themes/provision/assets/sass/**
+wp-content/themes/provision/assets/js/app/**
+
+##Files to ignore
+.DS_Store
+.htaccess
+docker-compose.yml
+license.txt
+readme.html
+README.md
+wp-activate.php
+wp-blog-header.php
+wp-comments-post.php
+wp-config-sample.php
+wp-config.php
+wp-links-opml.php
+wp-load.php
+wp-login.php
+wp-mail.php
+wp-settings.php
+wp-signup.php
+wp-trackback.php
+xmlrpc.php
+wp-cron.php
+.htaccess
+wp-config.php
+
+#LegacyFiles
+temp/**
+images/**
+.ftpquota
+.google42cf0c0a33587763.html
+.google798daadc2748d647
+.htaccess.bk01.orig
+.htaccess.bk02
+error_log
+wp-config.php.before_liquid_web_changes
+wp-config.php.from_cybermedia_server
+wp-config.php.original.after_duplicator_install

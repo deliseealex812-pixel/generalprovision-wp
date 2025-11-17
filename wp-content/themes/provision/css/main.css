@@ -1,0 +1,893 @@
+/*
+Theme Name: Provision
+Author: Hans Hoberg
+Description: Provision Main Page stylesheet
+Version: 1.0
+*/
+
+.page-container {
+  background-color: #2e2925;
+}
+
+.page-container section {
+  clear: both;
+}
+
+/*****************************************************************************************
+ *
+ * section1 stylesheet start
+ *
+ *****************************************************************************************/
+
+#section1 {
+  padding: 0px 0 75px;
+  position: relative;
+}
+
+#section1 .section-content {
+  padding-top: 6%;
+  z-index: 3;
+}
+.video-wrap {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-attachment: scroll;
+  overflow: hidden;
+}
+
+.video-overlay {
+  height: 101%;
+  width: 100%;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  z-index: 2;
+  background: black;
+  opacity: 0.3;
+}
+
+#video-bg {
+  min-width: 100%;
+  min-height: 100%;
+  position: relative;
+  z-index: 1;
+}
+
+video {
+  margin-bottom: -6px;
+}
+
+/* section1 mobile */
+@media (max-width: 1279px) {
+  #section1 {
+    padding: 35px 0 75px;
+  }
+  #section1 .section-content {
+    padding-top: 0;
+  }
+  .video-wrap {
+    display: none;
+  }
+  .video-overlay {
+    display: none;
+  }
+  #video-bg {
+    display: none;
+  }
+  video {
+    display: none;
+  }
+}
+
+#section1 p {
+  color: #f2eeeb;
+  font-family: "ProximaNovaReg";
+  line-height: 1;
+  font-size: 22px;
+}
+
+#section1 p > .bold {
+  font-family: "ProximaNovaReg";
+  font-weight: bold;
+}
+
+#section1 .input-addon-group {
+  float: none;
+  width: 417px;
+  margin: 0 auto;
+  display: block;
+}
+
+/*****************************************************************************************
+ *
+ * location stylesheet start
+ *
+ *****************************************************************************************/
+
+#location .location-wrap {
+  box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.5);
+  background-color: #121110;
+  min-height: 750px;
+  display: flex;
+}
+
+#location .location-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 50px;
+  text-align: center center;
+  background-color: white;
+  color: #a6974e;
+  font-family: "ProximaNovaSBold";
+  font-size: 20px;
+  font-weight: bold;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+#location .section-content img {
+  margin-top: 147px;
+}
+
+#location .section-content h1 {
+  margin-top: 56px;
+  font-size: 40px;
+  line-height: 1;
+  text-align: center;
+  color: #a6974e;
+}
+
+#location .section-content h4 {
+  margin-top: 14px;
+  font-family: "ProximaNovaSBold";
+  font-size: 14px;
+  font-weight: bold;
+  line-height: 1.07;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+#location .section-content p {
+  margin: 34px auto 0;
+  font-family: "ProximaNovaReg";
+  font-size: 15px;
+  line-height: 1.33;
+  text-align: justify;
+  max-width: 300px;
+}
+
+#location .section-content .cta {
+  margin-top: auto;
+  margin-bottom: 100px;
+}
+
+#location .section-content a.cta {
+  padding: 13px 25px;
+  text-transform: uppercase;
+  width: 177px;
+  height: 50px;
+  box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.25);
+  border: solid 2px #a6974e;
+  background-color: #a6974e;
+
+  font-family: "ProximaNovaReg";
+  font-size: 20px;
+  font-weight: bold;
+  line-height: 1.2;
+  text-align: center;
+  color: white;
+}
+
+#location .section-content a.cta:hover {
+  background-color: transparent;
+  text-decoration: none;
+  color: #a6974e;
+}
+
+.location-wrap .location-mask {
+  background-image: linear-gradient(to bottom, rgba(18, 17, 16, 0), #121110);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+#location .right-wrap {
+  padding: 0;
+  background: url("../images/remote_background.jpg") no-repeat center top;
+  background-size: 775px;
+}
+
+#location .center-wrap {
+  padding: 0;
+  background: url("../images/downtown_background.jpg") no-repeat center top;
+  background-size: 775px;
+}
+
+#location .left-wrap {
+  padding: 0;
+  background: url("../images/section1.jpg") no-repeat center -50%;
+}
+
+@media screen and (max-width: 1200px) {
+  #location .section-content img {
+    max-height: 175px;
+  }
+}
+
+/* For phone portrait and landscape */
+@media screen and (max-width: 900px) {
+  #location .location-wrap {
+    display: block;
+  }
+
+  .location-wrap .location-mask {
+    height: -webkit-fill-available;
+    display: block;
+    flex-direction: unset;
+    align-items: unset;
+    justify-content: unset;
+  }
+
+  #location .location-wrap {
+    height: 2250px;
+  }
+  #location .right-wrap {
+    height: 750px;
+    background-size: 825px;
+  }
+  #location .left-wrap {
+    height: 750px;
+    background: url("../images/section1.jpg") no-repeat center top;
+  }
+  #location .center-wrap {
+    height: 750px;
+    background-size: 825px;
+  }
+  .location-wrap .location-mask.left {
+    height: 675px;
+  }
+
+  #location .section-content .cta {
+    margin: 50px auto;
+  }
+}
+
+/*****************************************************************************************
+ *
+ * section2 stylesheet start
+ *
+ *****************************************************************************************/
+
+#section2 .section-content {
+  padding: 135px 0 125px;
+  color: #f2eeeb;
+}
+
+/*****************************************************************************************
+ *
+ * section3 stylesheet start
+ *
+ *****************************************************************************************/
+
+#section3 .section-content {
+}
+
+#main_btn_list {
+  width: 100%;
+  display: flex;
+}
+
+#main_btn_list li {
+  width: 30%;
+  float: left;
+  align-items: stretch;
+  position: relative;
+}
+
+#main_btn_list li:first-child,
+#main_btn_list li:last-child {
+  width: 5%;
+}
+
+#main_btn_list li > a img.main-btn-bg,
+#main_btn_list li > a img.main-btn-bg-hover {
+  width: 100%;
+  height: auto;
+}
+
+#main_btn_list li > a > .icon-content {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+}
+
+#main_btn_list li > a > .icon-content img.main-btn-icon,
+#main_btn_list li > a > .icon-content img.main-btn-icon-hover {
+  width: auto;
+  height: 22%;
+  position: relative;
+  margin: 50% auto;
+}
+
+#main_btn_list li > a .main-btn-bg,
+#main_btn_list li > a:hover .main-btn-bg-hover,
+#main_btn_list li > a .main-btn-icon,
+#main_btn_list li > a:hover .main-btn-icon-hover {
+  display: block;
+}
+
+#main_btn_list li > a:hover .main-btn-bg,
+#main_btn_list li > a .main-btn-bg-hover,
+#main_btn_list li > a:hover .main-btn-icon,
+#main_btn_list li > a .main-btn-icon-hover {
+  display: none;
+}
+
+#main_btn_list li:first-child img,
+#main_btn_list li:last-child img {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/*****************************************************************************************
+ *
+ * as featured in stylesheet start
+ *
+ *****************************************************************************************/
+
+#as-featured-section .section-content {
+  background-color: #ebeaea;
+  padding: 40px 75px 75px 75px;
+}
+
+#as-featured-section .as-featured-section__header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 50px;
+  text-align: center center;
+  color: #2f2925;
+  font-family: "ProximaNovaSBold";
+  font-size: 20px;
+  font-weight: bold;
+  line-height: 1.2;
+  text-transform: uppercase;
+  margin-bottom: 25px;
+}
+
+#as-featured-section .as-featured-section__logo-wrap {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+#as-featured-section .as-featured-section__logo img {
+  max-width: 75%;
+  height: auto;
+}
+
+@media screen and (max-width: 767px) {
+  #as-featured-section .section-content {
+    padding: 40px 0px 40px 0px;
+    height: 500px;
+  }
+
+  #as-featured-section .as-featured-section__logo-wrap {
+    flex-wrap: wrap;
+    width: 320px;
+    margin: 0 auto;
+  }
+
+  #as-featured-section .as-featured-section__logo img {
+    width: 100px;
+    margin: 25px;
+  }
+}
+
+/*****************************************************************************************
+ *
+ * featured member review stylesheet start
+ *
+ *****************************************************************************************/
+
+/* For large desktop and up */
+#member-review-section .section-content {
+  height: 775px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#member-review-section .member-review-section__quote-wrap {
+  height: 65%;
+  width: 80%;
+  border: 1px solid #a5974d;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#member-review-section .member-review-section__quote-wrap::before {
+  content: "";
+  position: absolute;
+  width: 88px;
+  height: 88px;
+  right: 99%;
+  top: 10%;
+  background: #2e2925;
+  background-image: url(../images/open-quote.png);
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+#member-review-section .member-review-section__quote-wrap::after {
+  content: "";
+  position: absolute;
+  width: 88px;
+  height: 88px;
+  left: 99%;
+  bottom: 10%;
+  background: #2e2925;
+  background-image: url(../images/close-quote.png);
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+#member-review-section .member-review-section__quote-box {
+  background: #131211;
+  width: calc(100% - 80px);
+  height: calc(100% - 80px);
+  display: flex;
+}
+
+#member-review-section .member-review-section__portrait {
+  height: 100%;
+  width: 40%;
+}
+
+#member-review-section .member-review-section__portrait img {
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 50%;
+}
+
+#member-review-section .member-review-section__quote {
+  height: 100%;
+  font-family: "ProximaNovaReg";
+  font-size: 22px;
+  font-weight: normal;
+  font-stretch: normal;
+  font-style: normal;
+  line-height: 1.45;
+  letter-spacing: normal;
+  color: #f2eeeb;
+  padding: 3%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: left;
+}
+
+#member-review-section .member-review-section__quote__member-title {
+  margin-top: 5%;
+  font-family: "ProximaNovaSBold";
+}
+
+/* For tablets, and small/medium desktops */
+@media screen and (max-width: 1200px) {
+  #member-review-section .member-review-section__quote-wrap {
+    height: unset;
+  }
+
+  #member-review-section .member-review-section__quote-box {
+    display: unset;
+    width: unset;
+    height: unset;
+    margin: 5%;
+  }
+
+  #member-review-section .member-review-section__portrait {
+    height: 250px;
+    width: 250px;
+    margin-right: 3%;
+    float: left;
+  }
+
+  #member-review-section .member-review-section__quote {
+    display: block;
+    flex-direction: unset;
+    justify-content: unset;
+  }
+}
+
+/* For phone landscape only */
+@media screen and (max-width: 767px) {
+  #member-review-section .member-review-section__quote-wrap {
+    height: unset;
+  }
+
+  #member-review-section .member-review-section__quote-wrap::before,
+  #member-review-section .member-review-section__quote-wrap::after {
+    width: 35px;
+    height: 35px;
+    background-size: contain;
+  }
+
+  #member-review-section .member-review-section__quote {
+    font-size: 21px;
+  }
+}
+
+/* For phones portrait only */
+@media screen and (max-width: 599px) {
+  #member-review-section .member-review-section__quote-wrap {
+    height: unset;
+    width: 75%;
+  }
+
+  #member-review-section .member-review-section__quote-wrap::before,
+  #member-review-section .member-review-section__quote-wrap::after {
+    width: 35px;
+    height: 35px;
+    background-size: contain;
+  }
+
+  #member-review-section .member-review-section__quote-box {
+    width: calc(100% - 30px);
+    height: calc(100% - 30px);
+    flex-direction: column;
+  }
+
+  #member-review-section .member-review-section__portrait {
+    height: unset;
+    width: 100%;
+  }
+
+  #member-review-section .member-review-section__portrait img {
+    width: 100%;
+  }
+
+  #member-review-section .member-review-section__quote {
+    font-size: 14px;
+    overflow: hidden;
+  }
+
+  #member-review-section .member-review-section__quote__text {
+    overflow: scroll;
+  }
+}
+
+/*****************************************************************************************
+ *
+ * section7 stylesheet start
+ *
+ *****************************************************************************************/
+
+#section7 .section-content {
+  background: url("../images/event_rental_downtown.jpg") no-repeat scroll top
+    center / cover transparent;
+  padding: 215px 0 215px 0;
+}
+
+#section7 .footer-content > p {
+  margin-top: 10px;
+  margin-bottom: 10px;
+  color: #f2eeeb;
+  font-size: 22px;
+}
+
+#section7 .divider.start {
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+#section7 .divider.end {
+  margin-top: 20px;
+  margin-bottom: 0;
+}
+
+/*****************************************************************************************
+ *
+ * feed content stylesheet start
+ *
+ *****************************************************************************************/
+
+#feed-wrapper {
+  width: 100%;
+  position: relative;
+  padding: 40px 115px 115px;
+}
+
+#feed-wrapper h1 {
+  font-family: "MoonshinerRound";
+  font-size: 55px;
+  color: #a6974e;
+  margin: 0;
+  padding: 0;
+  line-height: 1;
+  text-align: center;
+}
+
+#wire_list {
+  margin-top: 50px;
+}
+
+.feed-wrap {
+  box-sizing: border-box;
+  display: inline-block;
+  margin-right: -4px;
+  padding: 0;
+}
+
+@media (min-width: 1300px) {
+  .feed-wrap {
+    box-sizing: border-box;
+    max-width: 325px;
+    min-width: 325px;
+    max-height: 325px;
+    min-height: 325px;
+  }
+}
+
+.fts-tweeter-wrap:nth-child(12n + 1) .tweeter-info,
+.feed-wrap:nth-child(12n + 1) .feed-content-overlay {
+  background-color: #2c3b2f;
+}
+.fts-tweeter-wrap:nth-child(12n + 2) .tweeter-info,
+.feed-wrap:nth-child(12n + 2) .feed-content-overlay {
+  background-color: #a79849;
+}
+.fts-tweeter-wrap:nth-child(12n + 3) .tweeter-info,
+.feed-wrap:nth-child(12n + 3) .feed-content-overlay {
+  background-color: #628971;
+}
+.fts-tweeter-wrap:nth-child(12n + 4) .tweeter-info,
+.feed-wrap:nth-child(12n + 4) .feed-content-overlay {
+  background-color: #5e2e1f;
+}
+.feed-wrap:nth-child(12n + 5) .feed-info,
+.feed-wrap:nth-child(12n + 5) .feed-content-overlay {
+  background-color: #628971;
+}
+.feed-wrap:nth-child(12n + 6) .feed-info,
+.feed-wrap:nth-child(12n + 6) .feed-content-overlay {
+  background-color: #5e2e1f;
+}
+.feed-wrap:nth-child(12n + 7) .feed-info,
+.feed-wrap:nth-child(12n + 7) .feed-content-overlay {
+  background-color: #bfb57b;
+}
+.feed-wrap:nth-child(12n + 8) .feed-info,
+.feed-wrap:nth-child(12n + 8) .feed-content-overlay {
+  background-color: #2c3b2f;
+}
+.feed-wrap:nth-child(12n + 9) .feed-info,
+.feed-wrap:nth-child(12n + 9) .feed-content-overlay {
+  background-color: #5e2e1f;
+}
+.feed-wrap:nth-child(12n + 10) .feed-info,
+.feed-wrap:nth-child(12n + 10) .feed-content-overlay {
+  background-color: #a69848;
+}
+.feed-wrap:nth-child(12n + 11) .feed-info,
+.feed-wrap:nth-child(12n + 11) .feed-content-overlay {
+  background-color: #628870;
+}
+.feed-wrap:nth-child(12n + 12) .feed-info,
+.feed-wrap:nth-child(12n + 12) .feed-content-overlay {
+  background-color: #302521;
+}
+
+/*new instagram shader*/
+.slicker-instagram-placeholder:hover .slicker-instaG-photoshadow {
+  background-color: #5e2e1f;
+  opacity: 0.7;
+}
+
+.slicker-instagram-placeholder:hover:nth-child(2) .slicker-instaG-photoshadow {
+  background-color: #628971;
+  opacity: 0.7;
+}
+
+.slicker-instagram-placeholder:hover:nth-child(3) .slicker-instaG-photoshadow {
+  background-color: #a79849;
+  opacity: 0.7;
+}
+
+.slicker-instagram-placeholder:hover:nth-child(4) .slicker-instaG-photoshadow {
+  background-color: #2c3b2f;
+  opacity: 0.7;
+}
+
+.feed-info {
+  background-position: center center;
+  background-size: cover;
+  box-sizing: border-box;
+  cursor: pointer;
+  font-family: "ProximaNovaReg";
+  font-size: 22px;
+  line-height: 26px;
+
+  position: relative;
+  word-wrap: break-word;
+  height: 325px;
+}
+
+.feed-info .feed-link {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.feed-info.has-bg {
+  background-color: transparent !important;
+  height: 325px;
+}
+
+.feed-info .feed-avatar,
+.feed-info .feed-user-name,
+.feed-info .feed-time {
+  opacity: 0;
+}
+
+.feed-info:hover .feed-avatar,
+.feed-info:hover .feed-user-name,
+.feed-info:hover .feed-time {
+  opacity: 1;
+}
+
+.feed-info.has-bg .feed-content {
+  opacity: 0;
+}
+
+.feed-info.has-bg:hover .feed-content-overlay,
+.feed-info.has-bg:hover .feed-content {
+  opacity: 1;
+}
+
+.feed-content-overlay {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  opacity: 0;
+}
+
+.feed-info-wrapper {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  padding: 20px;
+  z-index: 1;
+}
+
+.feed-info.has-bg:hover .feed-content-overlay {
+  opacity: 0.5;
+}
+
+.feed-avatar {
+  float: left;
+}
+
+.feed-avatar img {
+  border-radius: 50px;
+  max-width: 100%;
+  width: 50px;
+  height: 50px;
+  float: left;
+  margin-right: 10px;
+}
+
+.feed-user-name,
+.feed-user-name > a {
+  margin-top: 10px;
+  font-family: "ProximaNovaReg";
+  font-size: 16px;
+  font-weight: bold;
+  color: #bfb57b;
+  line-height: 1;
+}
+
+.feed-content {
+  height: 150px;
+  overflow: hidden;
+  clear: both;
+  margin-top: 25px;
+  padding-right: 20px;
+  font-family: "ProximaNovaReg";
+  font-size: 18px;
+  line-height: 22px;
+  color: #ffffff;
+}
+
+.feed-content > a,
+.feed-content > a:hover {
+  color: #bfb57b;
+  text-decoration: underline;
+  font-family: "ProximaNovaReg";
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.feed-content h3 {
+  margin-top: 25px;
+  font-family: "ProximaNovaReg";
+  font-weight: bold;
+  font-size: 20px;
+  line-height: 22px;
+  color: #ffffff;
+}
+
+.feed-content p {
+  font-family: "ProximaNovaReg";
+  font-size: 18px;
+  line-height: 22px;
+  color: #ffffff;
+}
+
+.feed-time {
+  font-family: "ProximaNovaReg";
+  font-size: 14px;
+  color: #ffffff;
+  position: absolute;
+  left: 20px;
+  bottom: 20px;
+}
+
+@media screen and (max-width: 767px) {
+  .section-button {
+    width: 100%;
+    padding: 10px;
+  }
+
+  .section-button img {
+    width: 80%;
+  }
+}
+
+@media (max-width: 640px) {
+  p,
+  h5 {
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  #section1 .input-addon-group {
+    width: 340px;
+  }
+
+  #section1 .input-addon-group > .input-addon {
+    width: 180px;
+  }
+
+  #feed-wrapper {
+    padding: 10px;
+  }
+}
+
+@media (max-width: 418px) {
+  .top-logo img {
+    width: 100%;
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+}

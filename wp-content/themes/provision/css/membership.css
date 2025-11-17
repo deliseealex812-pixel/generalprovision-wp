@@ -1,0 +1,405 @@
+/*
+Theme Name: Provision
+Author: Hans Hoberg
+Description: Provision Main Page stylesheet
+Version: 1.0
+*/
+
+.content-area {
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.membership-hero-wrap {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+.mask {
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.65);
+    z-index: 1;
+}
+
+.membership-header-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.membership-hero-image-wrap {
+ position: relative;
+}
+
+.slick-prev {
+    z-index: 999;
+    left: 50px;
+}
+
+.slick-next {
+    z-index: 999;
+    right: 50px;
+}
+
+.membership-header-wrap, .membership-hero-wrap img {
+    width: 100%;
+    height: 100%;
+    height: 790px;
+}
+
+.membership-title {
+    margin: 109px auto 0;
+    max-width: 350px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(46, 41, 37, 0.75);
+    border: solid 1px #ffffff;
+    z-index: 2;
+}
+
+.membership-title-icon-wrap {
+    position: absolute;
+    background-color: rgba(46, 41, 37, 1);
+    z-index: 1;
+    top: -25px;
+    width: 50px;
+    height: 51px;
+    max-width: 100%;
+    border-radius: 25px;
+}
+
+img.membership-title-icon {
+    width: 50px;
+    height: 51px;
+    object-fit: contain;
+}
+
+.membership-title-text{
+    margin: 45px;
+    font-size: 60px;
+	line-height: 0.7;
+	text-align: center;
+	color: #ffffff;
+}
+
+.membership-subtitle {
+    z-index: 2;
+}
+
+.membership-subtitle p {
+    max-width: 580px;
+	height: 240px;
+    font-family: 'ProximaNovaReg';
+	font-size: 22px;
+	font-weight: 300;
+	font-style: normal;
+	font-stretch: normal;
+	line-height: 1.82;
+	letter-spacing: normal;
+	text-align: center;
+    color: #ffffff;
+    margin: 60px auto 109px;
+    opacity: 1;
+}
+
+.membership-level-content {
+    margin: 100px auto;
+}
+
+.membership-levels-wrap {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: auto;
+    padding: 0;
+}
+
+.membership-level {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    min-height: 786px;
+}
+
+.membership-level-image-wrap {
+    display: flex;
+    justify-content: center;
+}
+
+h3.membership-level-title{
+    font-family: 'moonshinerround';
+    margin: 20px auto 0;
+    font-size: 40px;
+	line-height: 1.0;
+	text-align: center;
+	color: #a6974e;
+}
+h4.membership-level-rate{
+    text-transform: uppercase;
+    margin: 10px auto 0;
+    font-size: 14px;
+	font-weight: bold;
+	line-height: 1.71;
+	text-align: center;
+	color: #ffffff;
+}
+p.membership-level-description{
+    margin: 20px auto 0;
+    font-family: 'ProximaNovaReg';
+	font-size: 15px;
+	line-height: 1.33;
+	text-align: justify;
+    color: #f2eeeb;
+    max-width: 285px;
+}
+ul.membership-level-highlights {
+    margin: 40px auto 0;
+    flex-grow: 1;
+    max-width: 285px;
+}
+
+ul li.membership-level-highlight {
+    border-left: solid 2px #a6974e;
+    opacity: 1;
+    margin-top: 13px;
+    padding-left: 10px;
+    font-family: 'ProximaNovaReg';
+    font-size: 15px;
+    font-weight: bold;
+    line-height: 1.3;
+    color: #ffffff;
+}
+a.membership-level-cta {
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    justify-content: center;
+    font-family: 'ProximaNovaSBold';
+    text-transform: uppercase;
+    text-decoration: none;
+    margin: 40px auto;
+    width: 100%;
+    padding: initial;
+	height: 50px;
+	box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.25);
+    border: solid 2px #a6974e;
+    background-color:  #a6974e;
+    font-size: 16px;
+	font-weight: bold;
+	line-height: 1.5;
+	text-align: center;
+    color: #121110;
+    max-width: 285px;
+}
+a.membership-level-cta:hover {
+    background-color: transparent;
+    color:  #a6974e;
+}
+
+.member-amenities-wrap {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    width: 80%;
+    flex-wrap: wrap;
+    justify-content: center;
+    border-top: solid 2px #a6974e;
+    margin: 100px auto 0;
+}
+.member-amenities-title-wrap {
+    position: absolute;
+    top: -9px;
+    padding: 0 20px;
+    background-color: #181715;
+    margin: auto;
+}
+.member-amenities-title{
+    font-family: 'ProximaNovaReg';
+	font-size: 16px;
+	font-weight: normal;
+	font-style: normal;
+	font-stretch: normal;
+	line-height: 1.12;
+	letter-spacing: 0.5px;
+	text-align: center;
+    color: #a6974e;
+    text-transform: uppercase;
+}
+.member-amenity {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    margin-top: 50px;
+    width: 195px;
+}
+.member-amenity-image-wrap {
+}
+.membership-level-image {
+}
+p.member-amenity-text {
+    opacity: 1;
+    margin-top: 10px;
+    width: 195px;
+    font-family: 'ProximaNovaReg';
+	font-size: 14px;
+	font-weight: bold;
+	font-style: normal;
+	font-stretch: normal;
+	line-height: 1.71;
+	letter-spacing: normal;
+	text-align: center;
+	color: #ffffff;
+}
+.membership-cta-wrap {
+    display: flex;
+    justify-content: center;
+    margin: 113px auto 63px;
+}
+
+a.membership-cta {
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    justify-content: center;
+    font-family: 'ProximaNovaSBold';
+    text-transform: uppercase;
+    margin: 0px auto;
+    width: 340px;
+    padding: initial;
+    height: 50px;
+    box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.25);
+    border: solid 2px #a6974e;
+    background-color: #a6974e;
+    font-size: 16px;
+    font-weight: bold;
+    line-height: 1.5;
+    text-align: center;
+    color: #121110;
+}
+a.membership-cta:hover {
+    text-decoration: none;
+    background-color: transparent;
+    color:  #a6974e;
+}
+
+@media screen and (max-width: 417px) {
+    .gp-form input {
+        margin-bottom: 35px;
+    }
+}
+
+/* mobile styles */
+@media screen and (max-width: 1500px) {
+    .membership-header-wrap, .membership-hero-wrap img {
+        height: 675px;
+    }
+    
+    .email-wrap {
+        min-height: 100px;
+    }
+}
+
+/* ipad Pro styles */
+@media screen and (max-width: 1025px) {
+    .membership-header-wrap, .membership-hero-wrap img{
+        height: 535px;
+    }
+
+    .membership-title {
+        margin: 20px auto 0;
+    }
+
+    .membership-title-text {
+        line-height: 1;
+    }
+
+    .membership-subtitle p {
+        margin: 20px auto 0;
+        height: auto;
+    }
+}
+
+/* ipad styles */
+@media screen and (max-width: 769px) {
+    .membership-header-wrap, .membership-hero-wrap img{
+        height: 400px;
+    }
+    
+    .membership-title {
+        margin-top: 60px;
+    }
+}
+
+/* phone styles */
+@media screen and (max-width: 417px) {
+    .membership-header-wrap, .membership-hero-wrap img {
+        height: fit-content;
+    }
+
+    .membership-hero-wrap, .mask {
+        display: none;
+    }
+
+    .membership-title-icon-wrap img {
+        display: block;
+    }
+
+    .membership-subtitle p {
+        text-align: justify;
+        width: 300px;
+    }
+    
+    .member-amenities-wrap {
+        width: 100%;
+    }
+
+    .member-amenity {
+        max-width: 129px;
+    }
+
+    .member-amenity p {
+        max-width: 129px;
+    }
+    .membership-level-content {
+        margin-top: 45px;
+    }
+
+    .membership-level {
+        padding: 0;
+        margin-left: 15px;
+        margin-right: 15px;
+    }
+
+    img.membership-level-image {
+        height: 220px;
+        padding: 0;
+        max-width: 100%;
+    }
+
+    h4.membership-level-rate {
+        margin: 0 auto;
+    }
+
+    ul.membership-level-highlights {
+        margin: 20px auto 0;
+    }
+
+    p.membership-level-description {
+        max-width: 260px;
+    }
+
+    a.membership-level-cta {
+        margin-left: 0 auto;
+    }
+}

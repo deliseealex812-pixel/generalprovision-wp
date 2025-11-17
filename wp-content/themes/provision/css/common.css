@@ -1,0 +1,100 @@
+/*
+Theme Name: Provision
+Author: Hans Hoberg
+Description: Provision Common stylesheet
+Version: 1.0
+*/
+
+/* Margin */
+.marginL10 { margin-left: 10px; }
+.marginL20 { margin-left: 20px; }
+.marginL30 { margin-left: 30px; }
+.marginL40 { margin-left: 40px; }
+.marginL50 { margin-left: 50px; }
+.marginR10 { margin-right: 10px; }
+.marginR20 { margin-right: 20px; }
+.marginR30 { margin-right: 30px; }
+.marginR40 { margin-right: 40px; }
+.marginR50 { margin-right: 50px; }
+.marginT10 { margin-top: 10px; }
+.marginT20 { margin-top: 20px; }
+.marginT30 { margin-top: 30px; }
+.marginT40 { margin-top: 40px; }
+.marginT50 { margin-top: 50px; }
+.marginB10 { margin-bottom: 10px; }
+.marginB20 { margin-bottom: 20px; }
+.marginB30 { margin-bottom: 30px; }
+.marginB40 { margin-bottom: 40px; }
+.marginB50 { margin-bottom: 50px; }
+
+/* header */
+
+
+
+.page-container:before, .page-container:after {
+    content: " ";
+    display: table;
+}
+
+.page-container:after {
+    clear: both;
+}
+
+.page-container h5 {
+    font-family: "ProximaNovaReg";
+    font-size: 22px;
+    line-height: 40px;
+    color: #f2eeeb;
+    font-weight: bold;
+}
+
+.section-content {
+    width: 100%;
+    position: relative;
+    text-align: center;
+}
+
+.section-bg {
+    z-index: -1;
+}
+
+.section-bg img {
+    width: 100%;
+    height: auto;
+    margin: 0;
+    padding: 0;
+}
+
+.join-us-content {
+    display: none;
+}
+
+.ipnut-addon-btn.btn {
+    width: 157px;
+    height: 49px;
+    line-height: 49px;
+    display: block;
+    float: left;
+    margin: 0;
+    padding: 0;
+}
+
+.ipnut-addon-btn.btn:hover {
+    text-decoration: none;
+}
+
+.input-addon-group input.input-addon {
+    width: 260px;
+    float: left;
+    border-radius: 0;
+    -moz-border-radius: 0;
+    -webkit-border-radius: 0;
+}
+
+.divider {
+    width: 244px;
+    height: 2px;
+    margin: 35px auto;
+    background-color: #bfb47e;
+    display: block;
+}

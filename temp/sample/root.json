@@ -1,0 +1,26 @@
+[
+    {"id":1, "text":"Calforria Superior Coult Alameda", "children":[
+        {"id":11, "text":"Hearing on Motion to Compel Discovery"},
+        {"id":12, "text":"Hearing on Demurrer"}
+    ]},
+    {"id":2, "text":"Calforria Superior Court Fresna", "children":[
+        {"id":21, "text":"Deposition, Date of"},
+        {"id":22, "text":"Hearing on Demurer", "children": [
+            {"id":221, "text":"L/D to File and erve Notice of Hearing and Dernuner(Electronic)"},
+            {"id":222, "text":"L/D to File and erve Notice of Hearing and Dernuner(Fax)"},
+            {"id":223, "text":"L/D to File and erve Notice of Hearing and Dernuner(Hand)"},
+            {"id":224, "text":"L/D to File and erve Notice of Hearing and Dernuner(Mail Outside State)"},
+            {"id":225, "text":"L/D to File and erve Notice of Hearing and Dernuner(Mail)"},
+            {"id":226, "text":"Reminder Reserve Motion Hearing Date with Clerk prior to Filing"}
+        ]},
+        {"id":23, "text":"Summons and Complaint Field in Court"}
+    ]},
+    {"id":3, "text":"Calforria Superior Court Los Angeles"},
+    {"id":4, "text":"Calforria Superior Court Los Angeles M/C Judge"},
+    {"id":5, "text":"Calforria Superior Court Napa"},
+    {"id":6, "text":"Calforria Superior Court Orrange"},
+    {"id":7, "text":"Calforria Superior Court Santa Oara"},
+    {"id":8, "text":"Calforria Superior Court Santa Cruz"},
+    {"id":9, "text":"Calforria Superior Court San Francisco"},
+    {"id":10, "text":"Calforria Superior Court Slanslaus"}
+]

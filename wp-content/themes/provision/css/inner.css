@@ -1,0 +1,296 @@
+/*
+Theme Name: Provision
+Author: Hans Hoberg
+Description: Provision Inner Page stylesheet
+Version: 1.0
+*/
+
+.inner-page-container {
+    height: 100%;
+    background-color: #191715;
+    padding-top: 60px;
+    color: #fff;
+}
+
+.inner-page-container p {
+    opacity: 0.7;
+}
+
+.inner-page-container a {
+    color: #a6974e;
+    cursor: pointer;
+}
+
+.inner-page-container a:hover {
+    color: #a6974e;
+    font-weight: bold;
+}
+
+.inner-page-container .btn {
+    opacity: 1;
+}
+
+/*****************************************************************************************
+ *
+ * primary content stylesheet start
+ *
+ *****************************************************************************************/
+
+.inner-page-container .primary-content h1 {
+    font-family: "moonshinerround";
+    font-size: 60px;
+    color: #fff;
+    text-align: center;
+    margin: 0;
+}
+
+.inner-page-container .primary-content h2 {
+    font-family: "ProximaNovaSBold";
+    font-size: 25px;
+    color: #fff;
+    text-align: center;
+    margin: 10px 0 0 0;
+}
+
+.inner-page-container .primary-content p {
+    font-family: "ProximaNovaLight";
+    font-size: 12px;
+    line-height: 17px;
+    margin-bottom: 25px;
+}
+
+.inner-page-container .primary-content a {
+    font-family: "ProximaNovaLight";
+    font-size: 12px;
+    line-height: 17px;
+    margin-bottom: 25px;
+    text-decoration: underline;
+}
+
+.inner-page-container .primary-content a:hover {
+    text-decoration: underline;
+}
+
+
+.inner-page-container .primary-content a.btn,
+.inner-page-container .primary-content button {
+    font-family: "ProximaNovaSBold";
+    font-size: 20px;
+    text-align: center;
+    text-transform: uppercase;
+    margin: 25px 0;
+    line-height: 1;
+    text-decoration: none;
+}
+
+.inner-page-container hr {
+    background-color: #a6974e;
+    clear: both;
+}
+
+.inner-page-container .primary-content .block {
+    border: 2px solid #a6974e;
+    width: auto;
+    height: 100%;
+    float: left;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.inner-page-container .primary-content .block h2 {
+    text-align: left;
+    cursor: pointer;
+    margin-bottom: 25px;
+}
+
+.inner-page-container .primary-content .block h2:hover {
+    color: #a6974e;
+}
+
+.inner-page-container .primary-content .block p {
+    margin: 0;
+    text-align: left;
+}
+
+.inner-page-container .primary-content .block img {
+    margin: 0;
+}
+
+.inner-page-container .primary-content .block div[class*="col"] {
+    padding-left: 0;
+    padding-right: 30px;
+}
+
+.inner-page-container .primary-content .block a.btn {
+    text-align: center;
+}
+
+/*****************************************************************************************
+ *
+ * second content stylesheet start
+ *
+ *****************************************************************************************/
+
+.second-content .side-logo {
+    text-align: center;
+    width: auto;
+}
+
+.second-content .side-content p {
+    text-align: center;
+}
+
+.second-content .divider {
+    width: 100%;
+}
+
+.second-content .divider.start {
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.second-content .divider.end {
+    margin-top: 20px;
+    margin-bottom: 0;
+}
+
+.second-content .covered-topic-content {
+    margin-top: 45px;
+}
+
+.second-content .covered-topic-content h2 {
+    font-family: "ProximaNovaLight";
+    font-size: 20px;
+    color: #fff;
+}
+
+.second-content .covered-topic-list {
+    margin-top: 40px;
+}
+
+.second-content .covered-topic-list li {
+    color: #FFFFFF;
+    list-style-position: inside;
+    list-style-type: initial;
+    font-family: "ProximaNovaLight";
+    font-size: 12px;
+    line-height: 20px;
+}
+
+.second-content .contact-info-content {
+    margin-top: 45px;
+}
+
+.second-content .contact-info-content h2 {
+    font-family: "ProximaNovaLight";
+    font-size: 20px;
+    color: #fff;
+}
+
+.second-content .contact-info-content .contact-info-list li {
+    border-top: 1px solid #a6974e;
+    color: #FFFFFF;
+    font-family: "ProximaNovaLight";
+    font-size: 12px;
+    line-height: 20px;
+    padding: 10px 0;
+}
+
+.second-content .contact-info-content .contact-info-list li > a {
+
+}
+/*****************************************************************************************
+ *
+ * subscribe content stylesheet start
+ *
+ *****************************************************************************************/
+
+.subscribe-content {
+    position: relative;
+}
+
+.subscribe-content h2 {
+    position: absolute;
+    width: 100%;
+    text-align: center;
+    left: 0;
+    top: 50%;
+    z-index: 1;
+    color: #FFFFFF;
+    margin: -50px 0 0 0;
+    font-family: "ProximaNovaSBold";
+    font-size: 42px;
+}
+
+.subscribe-content img {
+    width: 100%;
+    height: auto;
+    z-index: -1;
+}
+
+.subscribe-content .gp-form {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    margin-left: -209px;
+}
+
+.subscribe-content .gp-form p {
+    opacity: 1;
+}
+
+@media screen and (max-width: 360px) {
+    .subscribe-content h2 {
+        font-size: 28px;
+    }
+
+    .subscribe-content .gp-form {
+        margin-left: -50%;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
